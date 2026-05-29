@@ -38,3 +38,8 @@ The Power Spectral Density (PSD) analysis confirms that both reconstruction meth
 ## Conclusion & Future Perspectives
 
 At the current Signal-to-Noise Ratio (SNR), POD remains the optimal method. It achieves superior global energy reconstruction (PSNR/MSE) while being significantly less computationally intensive and easier to deploy than deep neural networks. However, the autoencoder's highly competitive structural fidelity (SSIM) highlights its strong potential for non-linear manifold learning. Moving forward, this study will expand to investigate harsher, low-SNR regimes — aligning with the framework of Gu et al. (2024). In these severely degraded conditions, the non-linear filtering capabilities of the attention-based autoencoder are expected to critically outperform the limitations of linear POD, fully justifying its computational cost.
+
+## References
+
+* **Gu, F., Discetti, S., Liu, Y., Cao, Z., & Peng, D. (2024).** *Denoising image-based experimental data without clean targets based on deep autoencoders*. Experimental Thermal and Fluid Science, 111195. [https://doi.org/10.1016/j.expthermflusci.2024.111195](https://doi.org/10.1016/j.expthermflusci.2024.111195)
+* **Towne, A., et al. (2023).** *Lightwheel and wavepacket structures in a turbulent jet*. AIAA Journal, 61(7). [https://doi.org/10.2514/1.J062203](https://doi.org/10.2514/1.J062203)
